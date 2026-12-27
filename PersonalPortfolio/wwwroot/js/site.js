@@ -21,16 +21,17 @@
 
         charIndex = isDeleting ? charIndex - 1 : charIndex + 1;
 
-        let speed = isDeleting ? 40 : 75;
+        let speed = isDeleting ? 20 : 35;
 
         if (!isDeleting && charIndex === currentRole.length) {
-            speed = 1800;
+            speed = 900;
             isDeleting = true;
         } else if (isDeleting && charIndex === 0) {
             isDeleting = false;
             roleIndex = (roleIndex + 1) % roles.length;
-            speed = 400;
+            speed = 200;
         }
+
 
         setTimeout(typeEffect, speed);
     }
