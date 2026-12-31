@@ -396,3 +396,12 @@ body {
         text-align: center;
     }
 }
+/* Prevent layout jump on mobile when typing animation wraps lines */
+@media (max-width: 768px) {
+    .typing-text,
+    #typing-text,
+    .typed-container {
+        display: block;
+        min-height: 3.2em; /* Reserves space for ~2 lines */
+    }
+}
